@@ -43,3 +43,7 @@ cd backend && uv run pytest
 ## Model licenses
 
 Model weights are downloaded, not included. Check each license before any commercial use; the face-parsing model is trained on CelebAMask-HQ, which is restricted to non-commercial research.
+
+## License
+
+The code is [MIT licensed](LICENSE). Downloaded model weights and third-party packages keep their own licenses.
