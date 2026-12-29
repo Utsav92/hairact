@@ -1,0 +1,15 @@
+[project]
+name = "hairact"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi", "uvicorn[standard]", "python-multipart",
+  "mflux==0.25.0", "mlx-lm", "torch", "transformers",
+  "mediapipe", "opencv-python-headless", "pillow", "numpy", "psutil",
+  "huggingface_hub",
+]
+[dependency-groups]
+dev = ["pytest", "httpx"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

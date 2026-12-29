@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+models/
+node_modules/
+.next/
+frontend/out/
+.env
+demo/assets/
+demo/server.log
+frontend/public/wasm/
