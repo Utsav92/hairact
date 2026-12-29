@@ -6,6 +6,8 @@ Try a haircut or hair color on your own photo before you cut it. Runs locally on
 
 **[Watch the launch video](demo/HairAct_launch.mp4)** (58 s). The model is AI-generated, not a real person. Generation time is shortened and the motion is a simulated camera move.
 
+Vertical cut for Reels: **[demo/HairAct_reel.mp4](demo/HairAct_reel.mp4)**
+
 ## Run
 
 Needs an Apple Silicon Mac, [uv](https://docs.astral.sh/uv/), Node.js and ffmpeg. Model downloads take several GB.
@@ -14,6 +16,10 @@ Needs an Apple Silicon Mac, [uv](https://docs.astral.sh/uv/), Node.js and ffmpeg
 cd backend && uv run python ../scripts/install_models.py && cd ..
 ./start.sh   # http://localhost:8765
 ```
+
+## Mac app
+
+After installing the models, `mac/build.sh` builds `HairAct.app` into `/Applications`. It starts and stops the local server itself and runs from the cloned folder, so keep the folder where it is. Needs the Xcode command line tools.
 
 ## Features
 

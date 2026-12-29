@@ -10,3 +10,4 @@ frontend/out/
 demo/assets/
 demo/server.log
 frontend/public/wasm/
+mac/build/
